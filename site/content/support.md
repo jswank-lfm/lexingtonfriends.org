@@ -16,14 +16,18 @@ organization.
 
 ---
 
-You may donate online here. *You are not required to have a PayPal account to
-donate: you may donate with a credit card mno fees for you.*
+You may donate online using Paypal. *You are not required to have a PayPal account to
+donate: you may donate with a credit card with no fees for you.*
 
 <form action="https://www.paypal.com/donate" method="post" target="_top">
 <input type="hidden" name="hosted_button_id" value="QBHGYBRVB5B78" />
 <input type="image" src="https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif" border="0" name="submit" title="PayPal - The safer, easier way to pay online!" alt="Donate with PayPal button" />
 <img alt="" border="0" src="https://www.paypal.com/en_US/i/scr/pixel.gif" width="1" height="1" />
 </form>
+
+---
+
+**You can also donate with [Venmo](https://account.venmo.com/u/lfmquakers).**
 
 ---
 
