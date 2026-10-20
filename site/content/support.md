@@ -16,7 +16,7 @@ organization.
 
 ---
 
-You may donate online using Paypal. *You are not required to have a PayPal account to
+**You may donate online using Paypal.** *You are not required to have a PayPal account to
 donate: you may donate with a credit card with no fees for you.*
 
 <form action="https://www.paypal.com/donate" method="post" target="_top">
@@ -31,7 +31,7 @@ donate: you may donate with a credit card with no fees for you.*
 
 ---
 
-If you would like to donate by check, please make it out to *Lexington Friends Meeting* and mail it to:
+**If you would like to donate by check**, please make it out to *Lexington Friends Meeting* and mail it to:
 
 **Lexington Friends Meeting**<br/>
 649 Price Avenue<br/>
