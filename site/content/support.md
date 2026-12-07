@@ -27,7 +27,9 @@ donate: you may donate with a credit card with no fees for you.*
 
 ---
 
-**You can also donate with [Venmo](https://account.venmo.com/u/lfmquakers).**
+**You can also donate with Venmo: [lfmquakers](https://account.venmo.com/u/lfmquakers).**
+
+**You can also donate with Zelle: Lexington Friends Meeting, treasurer@lexingtonfriends.org**
 
 ---
 
